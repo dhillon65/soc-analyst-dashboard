@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="panel">
+
+    <h3>
+
+        Alert Investigation
+
+    </h3>
+
+    <table class="table table-dark">
+
+        <tr>
+            <th>Alert ID</th>
+            <td>{{ alert.alert_id }}</td>
+        </tr>
+
+        <tr>
+            <th>Source IP</th>
+            <td>{{ alert.source_ip }}</td>
+        </tr>
+
+        <tr>
+            <th>Event Type</th>
+            <td>{{ alert.event_type }}</td>
+        </tr>
+
+        <tr>
+            <th>Severity</th>
+            <td>{{ alert.severity }}</td>
+        </tr>
+
+        <tr>
+            <th>Status</th>
+            <td>{{ alert.status }}</td>
+        </tr>
+
+        <tr>
+            <th>Timestamp</th>
+            <td>{{ alert.timestamp }}</td>
+        </tr>
+
+    </table>
+
+    <a href="/"
+       class="btn btn-secondary">
+
+        Back
+
+    </a>
+
+</div>
+
+{% endblock %}

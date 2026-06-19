@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="dashboard-grid">
+
+    <div class="metric-card">
+
+        <h5>Total Alerts</h5>
+
+        <h2>{{ alerts|length }}</h2>
+
+    </div>
+
+    <div class="metric-card critical">
+
+        <h5>Critical Alerts</h5>
+
+        <h2>{{ critical }}</h2>
+
+    </div>
+
+    <div class="metric-card warning">
+
+        <h5>Incidents</h5>
+
+        <h2>{{ incidents|length }}</h2>
+
+    </div>
+
+    <div class="metric-card success">
+
+        <h5>Known IOCs</h5>
+
+        <h2>{{ iocs|length }}</h2>
+
+    </div>
+
+</div>
+
+<div class="row mt-4">
+
+    <div class="col-lg-4">
+
+        <div class="panel">
+
+            <h4>Threat Severity</h4>
+
+            <canvas id="severityChart"></canvas>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-8">
+
+        <div class="panel">
+
+            <h4>Recent Alerts</h4>
+
+            <table class="table table-dark table-hover">
+
+                <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Source IP</th>
+                    <th>Event</th>
+                    <th>Severity</th>
+                    <th>Status</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody id="alertsTable">
+
+                {% for alert in alerts %}
+
+                <tr>
+
+                    <td>
+
+                        <a href="/alert/{{ alert.id }}"
+                           class="text-info">
+
+                            {{ alert.alert_id }}
+
+                        </a>
+
+                    </td>
+
+                    <td>{{ alert.source_ip }}</td>
+
+                    <td>{{ alert.event_type }}</td>
+
+                    <td>
+
+                        <span class="badge bg-danger">
+
+                            {{ alert.severity }}
+
+                        </span>
+
+                    </td>
+
+                    <td>{{ alert.status }}</td>
+
+                </tr>
+
+                {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<input type="hidden"
+       id="criticalCount"
+       value="{{ critical }}">
+
+<input type="hidden"
+       id="highCount"
+       value="{{ high }}">
+
+<input type="hidden"
+       id="mediumCount"
+       value="{{ medium }}">
+
+<input type="hidden"
+       id="lowCount"
+       value="{{ low }}">
+
+{% endblock %}

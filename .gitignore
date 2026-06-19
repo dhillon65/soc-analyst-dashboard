@@ -1,0 +1,39 @@
+# Python
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+.venv/
+env/
+
+# Database
+
+*.db
+
+# Exports
+
+exports/*.csv
+exports/*.xlsx
+
+# IDE
+
+.vscode/
+.idea/
+
+# Environment
+
+.env
+
+# OS
+
+Thumbs.db
+.DS_Store
+
+# Logs
+
+*.log

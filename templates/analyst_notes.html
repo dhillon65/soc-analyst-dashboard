@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="row">
+
+    <div class="col-lg-4">
+
+        <div class="table-card">
+
+            <h4>Add Analyst Note</h4>
+
+            <form action="/add_note"
+                  method="POST">
+
+                <div class="mb-3">
+
+                    <label>Alert ID</label>
+
+                    <input
+                        type="text"
+                        name="alert_id"
+                        class="form-control"
+                        required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label>Investigation Note</label>
+
+                    <textarea
+                        name="note"
+                        rows="5"
+                        class="form-control"
+                        required></textarea>
+
+                </div>
+
+                <button class="btn btn-danger w-100">
+
+                    Save Note
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-8">
+
+        <div class="table-card">
+
+            <h4>Analyst Notes</h4>
+
+            <table class="table table-dark table-hover">
+
+                <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Alert ID</th>
+                    <th>Note</th>
+                    <th>Created</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody>
+
+                {% for note in notes %}
+
+                <tr>
+
+                    <td>{{ note.id }}</td>
+
+                    <td>{{ note.alert_id }}</td>
+
+                    <td>{{ note.note }}</td>
+
+                    <td>{{ note.created_at }}</td>
+
+                </tr>
+
+                {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,483 @@
+/* =====================================================
+   GLOBAL
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0b1220;
+    color:#e5e7eb;
+    font-family:'Segoe UI',sans-serif;
+    overflow-x:hidden;
+}
+
+/* =====================================================
+   LOGIN PAGE
+===================================================== */
+
+.login-page{
+    background:
+    linear-gradient(
+        135deg,
+        #0b1220,
+        #111827,
+        #1e293b
+    );
+}
+
+.login-card{
+    background:#111827;
+    padding:40px;
+    border-radius:15px;
+    border:1px solid #1f2937;
+    box-shadow:
+    0 0 25px rgba(0,0,0,.4);
+}
+
+.login-icon{
+    font-size:60px;
+    color:#dc2626;
+}
+
+/* =====================================================
+   LAYOUT
+===================================================== */
+
+.wrapper{
+    display:flex;
+    min-height:100vh;
+}
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.sidebar{
+    width:260px;
+    background:#111827;
+    border-right:1px solid #1f2937;
+    position:fixed;
+    height:100%;
+}
+
+.sidebar-brand{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:25px 20px;
+
+    border-bottom:1px solid #1f2937;
+
+    background:#0f172a;
+}
+
+.sidebar-logo{
+
+    width:90px;
+
+    height:90px;
+
+    object-fit:contain;
+}
+
+.brand-text{
+
+    display:flex;
+
+    flex-direction:column;
+
+    line-height:1.2;
+}
+
+.brand-title{
+
+    font-size:20px;
+
+    font-weight:800;
+
+    color:#ffffff;
+
+    letter-spacing:1px;
+}
+
+.brand-subtitle{
+
+    font-size:12px;
+
+    color:#9ca3af;
+
+    letter-spacing:3px;
+}
+
+
+
+.sidebar ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.sidebar ul li{
+    margin-bottom:5px;
+}
+
+.sidebar ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:15px 25px;
+
+    font-size:17px;
+
+    font-weight:500;
+}
+
+.sidebar ul li a:hover{
+    background:#1e293b;
+    color:white;
+    border-left:4px solid #dc2626;
+}
+
+.sidebar ul li a i{
+    width:30px;
+}
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.main-content{
+    margin-left:260px;
+    width:100%;
+}
+
+.content{
+    padding:25px;
+}
+
+/* =====================================================
+   TOPBAR
+===================================================== */
+
+.topbar{
+    height:70px;
+    background:#111827;
+    border-bottom:1px solid #1f2937;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 25px;
+}
+
+.topbar h3{
+    margin:0;
+    font-size:22px;
+}
+
+.user-badge{
+    background:#1e293b;
+    padding:10px 18px;
+    border-radius:50px;
+}
+
+/* =====================================================
+   DASHBOARD GRID
+===================================================== */
+
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+}
+
+.login-brand{
+
+    text-align:center;
+
+    margin-bottom:25px;
+}
+
+.login-logo-large{
+
+    width:220px;
+
+    height:220px;
+
+    object-fit:contain;
+
+    filter:
+    drop-shadow(0 0 15px rgba(220,38,38,.4));
+}
+/* =====================================================
+   METRIC CARDS
+===================================================== */
+
+.metric-card{
+
+    background:#111827;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    border:1px solid #1f2937;
+
+    box-shadow:
+    0 0 15px rgba(0,0,0,.2);
+
+    transition:.3s;
+}
+
+.metric-card:hover{
+    transform:translateY(-3px);
+}
+
+.metric-card h5{
+    color:#9ca3af;
+    margin-bottom:10px;
+}
+
+.metric-card h2{
+    font-size:38px;
+    font-weight:bold;
+}
+
+.metric-card.critical{
+    border-left:5px solid #dc2626;
+}
+
+.metric-card.warning{
+    border-left:5px solid #f59e0b;
+}
+
+.metric-card.success{
+    border-left:5px solid #22c55e;
+}
+
+/* =====================================================
+   PANELS
+===================================================== */
+
+.panel{
+
+    background:#111827;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    border:1px solid #1f2937;
+
+    margin-bottom:25px;
+
+    box-shadow:
+    0 0 20px rgba(0,0,0,.2);
+}
+
+.panel h3,
+.panel h4{
+    margin-bottom:20px;
+}
+
+/* =====================================================
+   TABLES
+===================================================== */
+
+.table-dark{
+    --bs-table-bg:#111827;
+    --bs-table-striped-bg:#182233;
+    --bs-table-hover-bg:#1e293b;
+}
+
+.table td,
+.table th{
+    vertical-align:middle;
+}
+
+/* =====================================================
+   FORMS
+===================================================== */
+
+.form-control,
+.form-select{
+
+    background:#0f172a !important;
+
+    color:white !important;
+
+    border:1px solid #334155;
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    background:#0f172a !important;
+
+    color:white !important;
+
+    border-color:#dc2626;
+
+    box-shadow:none;
+}
+
+textarea{
+    resize:none;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.btn-danger{
+    background:#dc2626;
+    border:none;
+}
+
+.btn-danger:hover{
+    background:#b91c1c;
+}
+
+.btn-secondary{
+    background:#374151;
+    border:none;
+}
+
+.btn-warning{
+    color:black;
+}
+
+/* =====================================================
+   BADGES
+===================================================== */
+
+.badge{
+    padding:8px 12px;
+    font-size:12px;
+}
+
+/* =====================================================
+   ALERT COLORS
+===================================================== */
+
+.severity-critical{
+    color:#ef4444;
+}
+
+.severity-high{
+    color:#f59e0b;
+}
+
+.severity-medium{
+    color:#38bdf8;
+}
+
+.severity-low{
+    color:#22c55e;
+}
+
+/* =====================================================
+   CHARTS
+===================================================== */
+
+canvas{
+    max-height:350px;
+}
+
+/* =====================================================
+   SEARCH INPUT
+===================================================== */
+
+#iocSearch{
+    margin-bottom:20px;
+}
+
+/* =====================================================
+   FLASH MESSAGES
+===================================================== */
+
+.alert{
+    border:none;
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#374151;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#4b5563;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer{
+    text-align:center;
+    padding:15px;
+    color:#9ca3af;
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:992px){
+
+    .sidebar{
+        width:70px;
+    }
+
+    .sidebar span{
+        display:none;
+    }
+
+    .main-content{
+        margin-left:70px;
+    }
+
+    .sidebar-logo{
+        font-size:18px;
+    }
+}
+
+@media(max-width:768px){
+
+    .dashboard-grid{
+        grid-template-columns:1fr;
+    }
+
+    .topbar{
+        flex-direction:column;
+        height:auto;
+        padding:15px;
+        gap:10px;
+    }
+}

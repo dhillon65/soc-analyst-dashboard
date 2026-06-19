@@ -1,0 +1,17 @@
+[
+    {
+        "ioc_type": "IP",
+        "value": "185.220.101.1",
+        "threat_level": "Critical"
+    },
+    {
+        "ioc_type": "Domain",
+        "value": "evil-domain.com",
+        "threat_level": "High"
+    },
+    {
+        "ioc_type": "SHA256",
+        "value": "a7f98e65bcf1245678f5e8d2e11d44ab",
+        "threat_level": "Medium"
+    }
+]

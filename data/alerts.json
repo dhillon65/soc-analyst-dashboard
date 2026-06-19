@@ -1,0 +1,30 @@
+[
+    {
+        "alert_id": "ALT-1001",
+        "source_ip": "192.168.1.15",
+        "event_type": "Brute Force Attack",
+        "severity": "Critical",
+        "status": "Open"
+    },
+    {
+        "alert_id": "ALT-1002",
+        "source_ip": "10.0.0.25",
+        "event_type": "Malware Detection",
+        "severity": "High",
+        "status": "Investigating"
+    },
+    {
+        "alert_id": "ALT-1003",
+        "source_ip": "172.16.0.50",
+        "event_type": "Port Scan",
+        "severity": "Medium",
+        "status": "Open"
+    },
+    {
+        "alert_id": "ALT-1004",
+        "source_ip": "8.8.8.8",
+        "event_type": "Suspicious Login",
+        "severity": "Low",
+        "status": "Resolved"
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "technique_id": "T1110",
+        "technique_name": "Brute Force",
+        "tactic": "Credential Access"
+    },
+    {
+        "technique_id": "T1059",
+        "technique_name": "Command and Scripting Interpreter",
+        "tactic": "Execution"
+    },
+    {
+        "technique_id": "T1003",
+        "technique_name": "Credential Dumping",
+        "tactic": "Credential Access"
+    },
+    {
+        "technique_id": "T1021",
+        "technique_name": "Remote Services",
+        "tactic": "Lateral Movement"
+    }
+]
